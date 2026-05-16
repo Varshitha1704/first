@@ -30,7 +30,7 @@
 
 # 👩‍💻 About Me
 
-Passionate and dedicated BCA graduate with practical experience in **Artificial Intelligence, Machine Learning, and Data Science** through internships and academic projects.
+Passionate and dedicated BCA graduate, currently pursuing MCA, with practical experience in **Artificial Intelligence, Machine Learning, and Data Science** through internships and academic projects.
 
 I enjoy building intelligent systems that solve real-world problems using **Python, Machine Learning, and Predictive Analytics**. Interested in exploring innovative AI technologies and continuously improving technical skills through projects and learning.
 
@@ -59,12 +59,18 @@ I enjoy building intelligent systems that solve real-world problems using **Pyth
 - HTML
 - CSS
 
+## 🧠 Core Computer Science Knowledge
+- Data Structures and Algorithms (DSA)
+- Object-Oriented Programming (OOP)
+- Problem Solving
+- Basic DBMS Knowledge
+
 ---
 
 # 💼 Internship Experience
 
 ## 📍 Data Science Intern — Sconit Company
-📅 March 2024 – April 2024  
+📅 01 March 2024 – 01 April 2024  
 📍 Bangalore, Karnataka
 
 ### Responsibilities
@@ -72,6 +78,28 @@ I enjoy building intelligent systems that solve real-world problems using **Pyth
 - Learned data preprocessing and model building.
 - Assisted in analyzing datasets for meaningful insights.
 - Improved understanding of AI/ML workflows and predictive systems.
+
+## 📍AIML Intern — Airobosoft
+📅 01 August 2024 to 31 August 2024  
+📍 Bangalore, Karnataka
+
+### Responsibilities
+- Worked on Python programming tasks and mini-projects.
+- Learned core programming concepts and problem-solving techniques.
+- Improved coding skills through practical implementation.
+- Gained exposure to real-world software development workflows.
+- Enhanced understanding of AI/ML and data handling fundamentals.
+
+## 🏦 Software Engineering Job Simulation — JPMorgan Chase & Co.
+📅 2025  
+📍 Virtual Experience Program
+
+### Responsibilities
+- Completed real-world software engineering simulation tasks.
+- Worked on financial technology and backend development concepts.
+- Analyzed system requirements and debugging workflows.
+- Improved problem-solving and technical coding skills.
+- Learned industry-level development practices and Git workflows.
 
 ---
 
@@ -115,10 +143,11 @@ Built an AI-powered driver safety system capable of detecting drowsiness using f
 
 # 🏆 Achievements
 
-- 🎓 Successfully completed Data Science Internship
+- 🎓 Successfully completed Data Science Internship at Sconit Company
+- 🏦 Completed JPMorgan Chase & Co. Software Engineering Job Simulation
 - 📜 Earned Internship Certificate from Airobosoft
-- 💡 Developed AI/ML-based academic projects
-- 🚀 Active learner in AI and emerging technologies
+- 💡 Developed AI/ML-based academic projects including EV Range Prediction and Drowsiness    Detection System
+- 🚀 Active learner in AI, Machine Learning, and emerging technologies
 
 ---
 
@@ -126,7 +155,7 @@ Built an AI-powered driver safety system capable of detecting drowsiness using f
 
 ## 🏅 Airobosoft Internship Certificate
 - Python Programming
-- Data Science Fundamentals
+- Data Science Fundamentals 
 
 ---
 
