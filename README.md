@@ -1,196 +1,176 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=A855F7&center=true&vCenter=true&width=940&lines=Hey+there!+%F0%9F%91%8B;I'm+Sairaj+Moulasab+Nadaf;A+Full+Stack+%26+Web3+Developer;Passionate+about+Blockchain+%26+Innovation" alt="Typing SVG" />
 
-  <br><br>
+# ✨ Hey, I'm Varshitha C 👩‍💻
 
-  <!-- Profile Views -->
-  <img src="https://komarev.com/ghpvc/?username=SairajMN&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=3000&pause=1500&color=7F3FBF&center=true&vCenter=true&width=900&lines=AI+%26+ML+Enthusiast;Python+Developer;Data+Science+Learner;Building+Smart+Solutions+with+AI" alt="Typing SVG" />
 
-  <br><br>
+<br>
 
-  <!-- GitHub Activity Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SairajMN&theme=github" alt="GitHub Activity Graph" />
+<img src="https://komarev.com/ghpvc/?username=Varshitha1704&label=Profile%20Views&color=7F3FBF&style=flat" alt="Profile Views" />
 
-  <br><br>
+<br><br>
 
-  <!-- GitHub Streak -->
-  <img src="https://nirzak-streak-stats.vercel.app/?user=SairajMN&theme=dark&hide_border=true" alt="GitHub Streak" />
+<img src="https://github-readme-stats.vercel.app/api?username=Varshitha1704&show_icons=true&theme=tokyonight&hide_border=true" />
 
-  <br><br>
+<br><br>
 
-  <!-- Tech Stack -->
-  <h3>🛠️ Tech Stack & Tools</h3>
-  <p>
-    <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-    <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-    <img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white" alt="Solidity" />
-    <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-    <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-    <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-    <img src="https://img.shields.io/badge/Foundry-000000?style=for-the-badge&logo=ethereum&logoColor=white" alt="Foundry" />
-    <img src="https://img.shields.io/badge/Hardhat-FF6B35?style=for-the-badge&logo=hardhat&logoColor=white" alt="Hardhat" />
-    <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-    <img src="https://img.shields.io/badge/n8n-000000?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
-    <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-    <!-- automation black badge -->
-<a href="https://chain.link/badge"> <img src="https://chain.link/badge-automation-black" alt="automation secured with chainlink"></a>
-    <!-- market data black badge -->
-<a href="https://chain.link/badge"> <img src="https://chain.link/badge-market-data-black" alt="market data secured with chainlink"></a>
-    <!-- functions black badge -->
-<a href="https://chain.link/badge"> <img src="https://chain.link/badge-functions-black" alt="secured with chainlink"></a>
-    <!-- Data Stream black badge -->
-<a href="https://chain.link/badge"> <img src="https://chain.link/badge-data-streams-black" alt="Data Streams secured with chainlink"></a>
-  </p>
-
-  <br>
-
-  <!-- Connect with me -->
-  <h3>🌐 Connect with me</h3>
-  <p>
-    <a href="mailto:sairaj.nadaf@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-    <a href="https://www.linkedin.com/in/sairaj-m-n/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="https://x.com/sairaj_18"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" /></a>
-    <a href="https://github.com/SairajMN"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  </p>
-
-  <br>
-
-  <!-- Profile Summary -->
-  <h3>👨‍💻 About Me</h3>
-  <p align="center">
-    Full Stack Developer and Web3 Engineer passionate about building scalable, secure, and user-centric applications across Web2 and Web3 ecosystems.<br>
-    Skilled in React, Node.js, Express, MySQL, and Solidity, with strong expertise in smart contract development, testing, and deployment using Foundry & Hardhat.
-  </p>
-
-  <br>
-
-  <!-- Dynamic Quote -->
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random Dev Quote" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Varshitha1704&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-# Sairaj Moulasab Nadaf
+# 🌸 Varshitha C
 
-**Full Stack & Web3 Developer | DApps & Smart Contracts**  
- [Gmail](sairaj.nadaf@gmail.com) |  Gadag, Karnataka, India  
- [GitHub](https://github.com/SairajMN) | [LinkedIn](https://www.linkedin.com/in/sairaj-m-n/) | [X](https://x.com/sairaj_18)  
-
----
-
-##  Professional Summary
-Full Stack Developer and Web3 Engineer passionate about building **scalable, secure, and user-centric applications** across Web2 and Web3 ecosystems. Skilled in **React, Node.js, Express, MySQL, and Solidity**, with strong expertise in **smart contract development, testing, and deployment** using Foundry & Hardhat.  
-
-- Maintains a **strong GitHub presence** with daily contributions across multiple projects.  
-- Experienced in **open-source development** and **active Web3 hackathon participant**, delivering real-world decentralized solutions.  
-- Certified in **Cybersecurity (ISC2)** and **Blockchain Fundamentals**, applying **security-first principles** to development.  
-- Adaptable learner, strong problem-solver, and contributor to developer communities.  
-- Interested in **DeFi protocols, NFT ecosystems, decentralized identity, and cybersecurity applications in Web3**.  
+📧 Ammuvarshu1704@gmail.com  
+🔗 [GitHub](https://github.com/Varshitha1704)  
+🔗 [LinkedIn](https://www.linkedin.com/in/varshitha-gowda-998b16349)
 
 ---
 
-##  Technical Skills
-- **Frontend:** React, TypeScript, JavaScript (ES6+), Tailwind CSS, HTML5, CSS3, Vite  
-- **Backend:** Node.js, Express, REST APIs, MySQL, Sequelize, PHP (Laravel basics)  
-- **Web3:** Solidity, ethers.js, Foundry, Hardhat, Smart Contract Testing, Gas Optimization  
-- **Tools & DevOps:** Git/GitHub, Postman, Linux, VS Code, Chrome DevTools, Docker (basic), CI/CD (GitHub Actions)  
-- **Programming Languages:** Python, C, Java, PHP  
-- **Other Skills:** OAuth2 (Google/Facebook login), Razorpay/PayPal integration, Cybersecurity fundamentals  
+# 👩‍💻 About Me
+
+Passionate and dedicated BCA graduate with practical experience in **Artificial Intelligence, Machine Learning, and Data Science** through internships and academic projects.
+
+I enjoy building intelligent systems that solve real-world problems using **Python, Machine Learning, and Predictive Analytics**. Interested in exploring innovative AI technologies and continuously improving technical skills through projects and learning.
 
 ---
 
-##  Experience
-**Open-Source Developer** — *Remote / Self-driven Projects*  
-*2022 – Present*  
-- Contributed to **open-source blockchain & Web3 repositories** with active pull requests, bug fixes, and feature enhancements.  
-- Built **community-driven tools** such as smart contract templates, testing frameworks, and DeFi simulators.  
-- Maintained **consistent commit streak** across repositories, showcasing discipline and continuous growth.  
+# 🛠️ Technical Skills
 
-**Web3 Hackathon Participant** — *Multiple Blockchain Hackathons*  
-*2023 – 2025*  
-- Participated in **national & online hackathons**, building decentralized apps (NFT airdrops, staking, and DeFi protocols).  
-- Developed an **NFT airdrop & staking DApp (Sepolia Testnet)** during a blockchain hackathon.  
-- Collaborated with teams to design **innovative decentralized finance solutions**, focusing on usability and contract security.  
+### 💻 Programming
+- Python
+- Basic Java
+- C Programming
 
----
+### 🤖 AI / ML
+- Machine Learning
+- Predictive Modeling
+- Data Analysis
+- Facial Recognition
 
-##  Education
-**Master of Computer Applications (MCA)**  
-SMVIT College, Bangalore *(Joined: Dec 2025 – Present)*  
+### 📊 Tools & Technologies
+- Jupyter Notebook
+- VS Code
+- Git & GitHub
+- Google Colab
 
-**Bachelor of Computer Applications (BCA)**  
-KLE’s JT BCA College, Gadag, Karnataka *(Apr 2022 – Jun 2023)*  
-SME’s Abdul Kalam College, Gadag, Karnataka *(Aug 2023 – Aug 2025)*  
-*Expected Completion: August 2025*  
-
-**Pre-University Course (PUC) — PCMB**
-Swami Vivekanand PU College, Hulkoti, Karnataka *(Completed: 2022)*  
-- Studied **Physics, Chemistry, Mathematics, Biology (PCMB)**.  
-- Developed strong **analytical thinking, problem-solving, and logical reasoning skills**.  
+### 🌐 Web Basics
+- HTML
+- CSS
 
 ---
 
-##  Key Projects
-###  Bus Ticket Booking Application  
-*Tech: React, Node.js, Express, MySQL, OAuth, Razorpay*  
-- Built a **full-stack booking platform** with authentication, seat coordination, and integrated payments.  
-- Added **Google & Facebook login**, Razorpay payments, and cancellation handling.  
-- Designed a responsive **React + Tailwind frontend** and REST API backend.  
+# 💼 Internship Experience
 
-###  Online Shopping Website  
-*Tech: TypeScript, HTML, CSS, JavaScript*  
-- Built an **e-commerce prototype** with product listing, cart, and checkout flow.  
-- Added **search, sorting, and filtering** features for improved user experience.  
-- Implemented **session-based persistence** and modular TypeScript architecture.  
+## 📍 Data Science Intern — Sconit Company
+📅 March 2024 – April 2024  
+📍 Bangalore, Karnataka
 
-###  [Foundry Smart Contracts](https://github.com/SairajMN/SMARTCONTRACT-Development.git)  
-*Tech: Solidity, Foundry*  
-- Developed and tested **ERC20 & ERC721 smart contracts**.  
-- Added **role-based access control, security checks, and unit testing**.  
-- Optimized contracts for **gas efficiency and upgradeability**.  
-
-### [DeFiFlow](https://github.com/SairajMN/DeFiFlow.git) 
-*Tech: JavaScript, ethers.js*  
-- Simulated **DeFi operations** (swaps, staking, liquidity provision).  
-- Built a **frontend integrated with ethers.js** for blockchain interactions.  
-
-###  Daily Logger  
-*Tech: Markdown, JavaScript*  
-- Created a **habit tracker & task logger** to improve productivity.  
-- Shows **commit discipline** with daily GitHub updates.  
-
-###  Portfolio Website  
-*Tech: React, Tailwind CSS, HTML, CSS, JavaScript*  
-- Designed and deployed **personal portfolio website**.  
-- Features **light/dark mode, responsive UI, and project showcase**.  
+### Responsibilities
+- Worked on real-time data science tasks and datasets.
+- Learned data preprocessing and model building.
+- Assisted in analyzing datasets for meaningful insights.
+- Improved understanding of AI/ML workflows and predictive systems.
 
 ---
 
-##  Achievements
-- **Open-Source Contributor:** Active in blockchain & Web3 communities with public repositories.  
-- **Hackathon Participation:** Delivered working DApps in Web3 hackathons (NFTs, staking, DeFi).  
-- **GitHub Streak:** Maintained a **100+ day commit streak**, showcasing consistency and discipline.  
+# 🚀 Projects
+
+## ⚡ EV Range Prediction Model
+📅 August 2024
+
+### 📌 Description
+Developed a machine learning model to estimate the driving range of electric vehicles using multiple parameters and predictive analytics.
+
+### 🔧 Technologies Used
+- Python
+- Data Analysis
+- Machine Learning
+
+### ✨ Features
+- Accurate EV range estimation
+- Data-driven predictions
+- Model evaluation and optimization
 
 ---
 
-##  Certifications
-- **ISC2 – Certified in Cybersecurity (CC):** IAM, network security, incident response.
-- **Cybrary – Cyber Kill Chain:** Threat intelligence, attack lifecycle, and mitigation strategies.
-- **Blockchain Basics (Cyfrin Updraft):** Smart contracts, decentralized applications.
-- **Certisured – Automation with n8n:** Workflow automation and integration.
-- **Coursera Specialization:** Applied computer science & development skills.
-- **Sololearn Certificates:** JavaScript & Web Development.
+## 😴 Drowsiness Detection System
+📅 August 2024
+
+### 📌 Description
+Built an AI-powered driver safety system capable of detecting drowsiness using facial recognition and machine learning techniques.
+
+### 🔧 Technologies Used
+- Python
+- Machine Learning
+- Facial Recognition
+
+### ✨ Features
+- Real-time drowsiness detection
+- Safety alert mechanism
+- Improved detection accuracy
 
 ---
 
-##  Languages & Interests
-- **Languages:** English, Kannada, Hindi  
-- **Interests:** Blockchain, Cybersecurity, AI integration, Open-source, Photography, Mountain Biking, Wildlife  
+# 🏆 Achievements
+
+- 🎓 Successfully completed Data Science Internship
+- 📜 Earned Internship Certificate from Airobosoft
+- 💡 Developed AI/ML-based academic projects
+- 🚀 Active learner in AI and emerging technologies
 
 ---
 
- **Consistent GitHub Contributor:** Maintains daily commits and active repositories, reflecting **continuous learning, discipline, and open-source collaboration**.
+# 📜 Certifications
 
+## 🏅 Airobosoft Internship Certificate
+- Python Programming
+- Data Science Fundamentals
 
+---
+
+# 🌱 Interests
+
+- 📚 Reading
+- ✍️ Writing
+- 🍳 Cooking
+- 🤖 Exploring AI Technologies
+
+---
+
+# 📈 GitHub Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Varshitha1704&theme=tokyo-night" />
+
+</div>
+
+---
+
+# 🌐 Connect With Me
+
+<div align="center">
+
+<a href="mailto:Ammuvarshu1704@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://github.com/Varshitha1704">
+<img src="https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/varshitha-gowda-998b16349">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### ✨ “Learning Never Stops — Every Project is a Step Forward.” ✨
+
+</div>
