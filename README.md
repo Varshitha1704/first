@@ -46,20 +46,20 @@ I enjoy building intelligent systems that solve real-world problems using **Pyth
 
 ### Undergraduate
 
--Bachelor of Computer Application(BCA)
--East West School of Business Management 
--2022-2025
+- Bachelor of Computer Application (BCA)
+- East West School of Business Management
+- 2022 - 2025
 
 ### Pre-University
 
--PCMB
--NITTE 
--2020-2022
+- PCMB
+- NITTE
+- 2020 - 2022
 
-### 10th grade
+### 10th Grade
 
--Cambridge English High School
--2022 
+- Cambridge English High School
+- 2022
 
 ---
 # 🛠️ Technical Skills
