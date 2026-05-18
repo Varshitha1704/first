@@ -36,6 +36,28 @@ I enjoy building intelligent systems that solve real-world problems using **Pyth
 
 ---
 
+# Education
+
+## Postgraduate
+   Master of Computer Application
+   Sir M Visvesvaraya Institute of Technology
+   2025 - Pursuing 
+
+## Undergraduate
+   Bachelor of Computer Application
+   East West School of Business Management 
+   2022-2025
+
+## Pre-University
+   PCMB
+   NITTE 
+   2020-2022
+
+## 10th grade
+   Cambridge English High School
+   2022 
+
+---
 # 🛠️ Technical Skills
 
 ### 💻 Programming
